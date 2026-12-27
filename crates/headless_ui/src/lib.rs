@@ -1,5 +1,5 @@
 //! Behaviour without a look, shared by the Bevy UI kits built on it
-//! (`neon_ui`, `pastel_ui`): everything a kit does that doesn't depend on
+//! (`neon_ui`, `pastel_ui`, `mono_ui`): everything a kit does that doesn't depend on
 //! how it looks.
 //!
 //! Nothing here knows of a palette, a skin or a face. Where a piece must

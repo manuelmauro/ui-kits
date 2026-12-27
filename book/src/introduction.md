@@ -1,7 +1,7 @@
 # Introduction
 
 ui_kits is a set of UI kits for [Bevy] 0.20 games. The kits are built for
-phones first. There are two of them, and they share one headless core:
+phones first. There are three of them, and they share one headless core:
 
 - **neon_ui** draws neon over deep space. It has square corners, hairline
   frames with a thick stripe, a condensed face, and glows instead of drop
@@ -9,13 +9,16 @@ phones first. There are two of them, and they share one headless core:
 - **pastel_ui** draws pastel paper. It has cream pages and soft cards,
   washes of lavender, mint and rose printed with patterns, calligraphy,
   and paper that lifts and tilts under the finger.
+- **mono_ui** draws in black and white. It has square corners, even
+  hairlines and solid fills, and turns what is pressed or chosen inside
+  out, so a game's own art is the only colour on screen.
 
-Both are drawn over **headless_ui**, which holds everything that doesn't
+All are drawn over **headless_ui**, which holds everything that doesn't
 depend on a look. That covers the widgets Bevy's `bevy_ui_widgets` lacks
 (steppers, pagers, page swipes, carousels, choices, dropdowns),
 scrolling with drags and flings, fades, focus rings, the safe area,
 responsive layout, screen-reader names, and the mobile-first tokens.
-Because the behaviour lives in the core, the two kits act the same way
+Because the behaviour lives in the core, the kits act the same way
 under a finger, a mouse, a keyboard or a screen reader. Only the look
 differs.
 

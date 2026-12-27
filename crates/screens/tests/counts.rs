@@ -62,6 +62,27 @@ fn tea_parties(height: u32) -> [(&'static str, App); 2] {
     ]
 }
 
+/// A screen of mono_ui's settles, as spawned and once a button of its has
+/// been disabled: then nothing is written past what Bevy writes.
+///
+/// Wrong answer: a skin that writes its look each frame, or eases for ever.
+#[test]
+fn a_mono_screen_settles() {
+    let mut app = layout_app(412, 1200, mono_ui::MonoUiPlugins);
+    load_faces(&mut app, mono_ui::theme::FACES);
+    let mut app = showing(app, screens::mono::tea_party(), IN_PLACE);
+    settle(&mut app, 1);
+    let button = all::<With<Button>>(&mut app)
+        .into_iter()
+        .find(|&b| app.world().get::<VisualState>(b) == Some(&VisualState::Idle))
+        .expect("a button to disable");
+    app.world_mut()
+        .entity_mut(button)
+        .insert(bevy::ui::InteractionDisabled);
+    assert_ne!(changes_in_a_frame(&mut app), bare(1));
+    settle(&mut app, 1);
+}
+
 /// What Bevy itself writes each frame for `roots` UI roots with nothing in
 /// them: what a screen writes past it is the kit's.
 fn bare(roots: usize) -> BTreeMap<String, usize> {

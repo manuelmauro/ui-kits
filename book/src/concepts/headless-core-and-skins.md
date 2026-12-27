@@ -2,7 +2,7 @@
 
 Every widget in the kits has two halves: what it does and how it looks.
 What it does lives in **headless_ui**, the headless core. How it looks
-lives in a **kit**, neon_ui or pastel_ui. This page explains where the
+lives in a **kit**, neon_ui, pastel_ui or mono_ui. This page explains where the
 line between them runs and what crosses it. Once you know that, you
 know which crate to look in for any behaviour, and why the two kits
 never drift apart.
@@ -162,7 +162,7 @@ might move to a repository of its own, is recorded in
 
 ## Recap
 
-- headless_ui does; neon_ui and pastel_ui draw.
+- headless_ui does; neon_ui, pastel_ui and mono_ui draw.
 - A control is a headless part with a look on it. Its state is on the
   part.
 - The core works out `VisualState`, and the kit eases a `Skin` towards

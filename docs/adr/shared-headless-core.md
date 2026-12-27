@@ -106,6 +106,9 @@ three crates and a showcase:
   ease whatever their looks are made of (neon's glows and stripes,
   pastel's patterns, lift and tilt) without generic skins. The cost is a
   little duplication in each kit's easing system.
+- mono_ui, black and white, is the third kit, in this repository, so the
+  core stays here with it. It adds nothing to the core: its looks are a
+  fill, a frame and an ink.
 - A game should add one kit's plugin group: both add Bevy's tab navigation
   and cursor icon plugins, which Bevy refuses twice.
 - The repository is renamed `ui_kits`; GitHub redirects the old URL, so

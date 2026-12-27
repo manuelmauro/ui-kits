@@ -19,6 +19,10 @@ use headless_ui::{
     paint::{ImageTint, Inked, InlineImageTint, Paint, TextCursor},
     scroll::Scroll,
 };
+use mono_ui::{
+    containers::{MonoCallout, MonoModal},
+    controls::MonoCheckbox,
+};
 use neon_ui::{
     chart::{LegendEntry, NeonLegend},
     containers::{NeonCallout, NeonModal},
@@ -46,6 +50,13 @@ fn neon(height: u32) -> App {
 fn pastel() -> App {
     let mut app = layout_app(412, 900, pastel_ui::PastelUiPlugins);
     load_faces(&mut app, pastel_ui::theme::FACES);
+    app
+}
+
+/// mono_ui in a phone's window.
+fn mono() -> App {
+    let mut app = layout_app(412, 900, mono_ui::MonoUiPlugins);
+    load_faces(&mut app, mono_ui::theme::FACES);
     app
 }
 
@@ -190,7 +201,7 @@ fn light_the_edge_and_open_the_dropdown(app: &mut App) {
 fn restyle(app: &mut App) {
     let world = app.world_mut();
     let checkboxes: Vec<Entity> = world
-        .query_filtered::<Entity, Or<(With<NeonCheckbox>, With<PastelCheckbox>)>>()
+        .query_filtered::<Entity, Or<(With<NeonCheckbox>, With<PastelCheckbox>, With<MonoCheckbox>)>>()
         .iter(world)
         .collect();
     for checkbox in checkboxes {
@@ -266,6 +277,19 @@ fn every_colour_a_kit_draws_on_a_screen_is_a_paint() {
             listened(alone, 900, pastel, screens::pastel::list(3)),
         );
         check("pastel extras", listened(alone, 900, pastel, pastel_extras));
+        let mono_extras = bsn! {
+            Node Children [ @MonoCallout -- @MonoModal ]
+        };
+        let mono = |_| mono();
+        check(
+            "mono tea party",
+            listened(alone, 900, mono, screens::mono::tea_party()),
+        );
+        check(
+            "mono list",
+            listened(alone, 900, mono, screens::mono::list(3)),
+        );
+        check("mono extras", listened(alone, 900, mono, mono_extras));
     });
 }
 

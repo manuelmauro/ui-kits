@@ -665,6 +665,7 @@ mod tests {
                 use pastel_ui::theme::{FONT_BODY, FONT_FLOURISH, FONT_HAND};
                 load_faces(&mut app, [FONT_BODY, FONT_HAND, FONT_FLOURISH]);
             }
+            Screen::Mono => load_faces(&mut app, mono_ui::theme::FACES),
             Screen::Neon | Screen::Gallery => {
                 use neon_ui::theme::{FONT, FONT_DISPLAY};
                 load_faces(&mut app, [FONT, FONT_DISPLAY]);

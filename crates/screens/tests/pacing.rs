@@ -669,7 +669,7 @@ fn on_a_clock_asking_for_nothing(mut app: App) -> Vec<String> {
         };
         for (_, system) in systems {
             let name = system.system().name().to_string();
-            let kit = ["headless_ui::", "neon_ui::", "pastel_ui::"]
+            let kit = ["headless_ui::", "mono_ui::", "neon_ui::", "pastel_ui::"]
                 .iter()
                 .any(|kit| name.contains(kit));
             if !kit || TIMING_INPUT.contains(&name.as_str()) {

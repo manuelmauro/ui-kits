@@ -4,5 +4,6 @@
 //! what a screen costs as it grows. No rendering: the caller brings it, or
 //! none.
 
+pub mod mono;
 pub mod neon;
 pub mod pastel;
