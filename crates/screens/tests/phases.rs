@@ -7,7 +7,7 @@ use bevy::{ecs::schedule::ScheduleLabel, prelude::*};
 use headless_ui::schedule::UiPhase;
 
 /// The crates whose systems must each be in one phase.
-const KITS: [&str; 3] = ["headless_ui::", "neon_ui::", "pastel_ui::"];
+const KITS: [&str; 4] = ["headless_ui::", "mono_ui::", "neon_ui::", "pastel_ui::"];
 
 /// The one kit system that runs in `First`, before Bevy's message update
 /// and in no phase: it moves the frames' requests on as Bevy's update
@@ -87,6 +87,11 @@ fn every_kit_system_is_in_one_phase() {
             "pastel",
             ui_testkit::layout_app(412, 800, pastel_ui::PastelUiPlugins),
             "pastel_ui::skin::animate::animate_skins",
+        ),
+        (
+            "mono",
+            ui_testkit::layout_app(412, 800, mono_ui::MonoUiPlugins),
+            "mono_ui::skin::animate::animate_skins",
         ),
     ] {
         let (misfiled, seen) = misfiled(app, &KITS);
@@ -175,6 +180,10 @@ fn nothing_races_the_focus_rings() {
         (
             "pastel",
             ui_testkit::layout_app(412, 800, pastel_ui::PastelUiPlugins),
+        ),
+        (
+            "mono",
+            ui_testkit::layout_app(412, 800, mono_ui::MonoUiPlugins),
         ),
     ] {
         app.update();

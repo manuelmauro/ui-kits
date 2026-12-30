@@ -3,7 +3,7 @@
 # ui_testkit and screens: they are what the tests are written with, not what
 # they check. The tests in screens run against each mutant all the same
 # (`test_package` in .cargo/mutants.toml)
-kits := "-p headless_ui -p neon_ui -p pastel_ui"
+kits := "-p headless_ui -p mono_ui -p neon_ui -p pastel_ui"
 
 # List available recipes
 default:
@@ -83,13 +83,13 @@ bench-memory:
 # `just bench-render neon before.json`, then, with the change,
 # `just bench-render neon after.json`.
 #
-# Time a screen (pastel, neon or gallery) drawn for real
+# Time a screen (pastel, neon, mono or gallery) drawn for real
 bench-render screen="pastel" out=("target/bench-render-" + screen + ".json"):
     @mkdir -p {{parent_directory(out)}}
     cargo run --release -p showcase -- {{screen}} --bench {{out}}
     cat {{out}}
 
-# Look at a showcase screen (pastel, neon or gallery; needs a window)
+# Look at a showcase screen (pastel, neon, mono or gallery; needs a window)
 showcase kit="pastel":
     cargo run -p showcase -- {{kit}}
 

@@ -8,6 +8,7 @@ repository.workspace = true
 publish = false
 
 [dependencies]
+mono_ui.workspace = true
 neon_ui.workspace = true
 pastel_ui.workspace = true
 bevy.workspace = true

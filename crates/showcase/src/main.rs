@@ -1,10 +1,11 @@
 //! The kits' screens, to look at, and to compare: the same settings screen
-//! drawn by pastel_ui and by neon_ui, over the same headless parts, and
+//! drawn by pastel_ui, by neon_ui and by mono_ui, over the same headless parts, and
 //! neon's gallery of the widgets the settings have no use for.
 //!
 //! ```text
 //! cargo run -p showcase -- pastel
 //! cargo run -p showcase -- neon
+//! cargo run -p showcase -- mono
 //! cargo run -p showcase -- gallery
 //! cargo run -p showcase -- pastel --screenshot pastel.png
 //! cargo run --release -p showcase -- pastel --bench pastel.json
@@ -46,16 +47,18 @@ mod bench;
 enum Screen {
     Pastel,
     Neon,
+    Mono,
     Gallery,
 }
 
 impl Screen {
-    const ALL: [Screen; 3] = [Screen::Pastel, Screen::Neon, Screen::Gallery];
+    const ALL: [Screen; 4] = [Screen::Pastel, Screen::Neon, Screen::Mono, Screen::Gallery];
 
     fn name(self) -> &'static str {
         match self {
             Screen::Pastel => "pastel",
             Screen::Neon => "neon",
+            Screen::Mono => "mono",
             Screen::Gallery => "gallery",
         }
     }
@@ -218,6 +221,12 @@ fn show(app: &mut App, screen: Screen) {
             .insert_resource(ClearColor(neon_ui::theme::neon::VOID))
             .add_systems(Startup, |mut commands: Commands| {
                 commands.spawn_scene(screens::neon::tea_party());
+            }),
+        Screen::Mono => app
+            .add_plugins(mono_ui::MonoUiPlugins)
+            .insert_resource(ClearColor(mono_ui::theme::Palette::BLACK.void))
+            .add_systems(Startup, |mut commands: Commands| {
+                commands.spawn_scene(screens::mono::tea_party());
             }),
         Screen::Pastel => app
             .add_plugins(pastel_ui::PastelUiPlugins)

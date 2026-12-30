@@ -25,6 +25,15 @@ mod pastel {
     };
 }
 
+#[allow(unused_imports)]
+mod mono {
+    pub use mono_ui::{
+        a11y, anim, focus, grip, headless, interaction, layout, overscroll, paint, popup, redraw,
+        safe_area, schedule, scroll,
+        theme::{TextScale, composite, contrast, rgb, rgba, tracking},
+    };
+}
+
 /// Compiles only if both arguments have one type.
 fn same_type<T>(_: T, _: T) {}
 
@@ -33,13 +42,17 @@ fn same_type<T>(_: T, _: T) {}
 // Ruled-out-by: the kits' and headless_ui's variants must have one type,
 // and a game's set must equal the one the kits configure.
 #[test]
-fn both_kits_name_headless_uis_own_phases() {
+fn every_kit_names_headless_uis_own_phases() {
     same_type(
         neon::schedule::UiPhase::Parts,
         headless_ui::schedule::UiPhase::Parts,
     );
     same_type(
         pastel::schedule::UiPhase::Parts,
+        headless_ui::schedule::UiPhase::Parts,
+    );
+    same_type(
+        mono::schedule::UiPhase::Parts,
         headless_ui::schedule::UiPhase::Parts,
     );
     assert_eq!(

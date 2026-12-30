@@ -6,9 +6,9 @@
 # so every mutant builds and runs as the suite does.
 
 # By default only the mutated package's own tests run. The kits' tests also
-# pin the core they share, and the whole screens in `screens` pin all three,
+# pin the core they share, and the whole screens in `screens` pin all four,
 # so every mutant is run against all of them.
-test_package = ["headless_ui", "neon_ui", "pastel_ui", "screens"]
+test_package = ["headless_ui", "mono_ui", "neon_ui", "pastel_ui", "screens"]
 
 # A mutant that spins (an easing loop that never settles) is cut off rather
 # than waited on. The suite itself runs in seconds, but a mutant of the core
