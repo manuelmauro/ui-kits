@@ -1,6 +1,6 @@
 # Introduction
 
-ui_kits is a set of UI kits for [Bevy] 0.20 games. The kits are built for
+ui-kits is a set of UI kits for [Bevy] 0.20 games. The kits are built for
 phones first. There are three of them, and they share one headless core:
 
 - **neon_ui** draws neon over deep space. It has square corners, hairline

@@ -64,7 +64,7 @@ player's `TextScale` (1.0 to 2.0), the `WindowClass` size classes
 (compact, medium, expanded, as in Material 3), and the bounded fallback
 scale under `MIN_LAYOUT_WIDTH` (360 dp), never below ×0.85. It
 summarises the accepted [mobile-first
-ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/mobile-first-dp-layout.md)
+ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/mobile-first-dp-layout.md)
 for someone laying out a screen.
 
 ### Taps, drags and drag areas
@@ -77,7 +77,7 @@ time, handing its drag to a finger left on it. It will explain which
 controls an area holds off, why they still look enabled, what
 `ActivateOnPress` does inside and outside an area, and how nested areas
 pick who takes a gesture, from the [one-finger
-ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/follow-one-finger-per-drag-area.md).
+ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/follow-one-finger-per-drag-area.md).
 
 ### Popups
 
@@ -88,7 +88,7 @@ focus-within ring reaches a popup through `PopupOf` as it reaches
 children through `ChildOf`, placement inside the safe area
 (`DropdownPlacement`), and which camera a root popup is drawn by, from
 the [popups
-ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/popups-are-roots-under-their-owner.md).
+ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/popups-are-roots-under-their-owner.md).
 
 ### Fades and inert subtrees
 
@@ -153,7 +153,7 @@ with `Node { flex_grow: 1., min_height: px(0) }`: touch drags, the mouse
 wheel and the trackpad, flings, the overscroll glow at either end, and
 why a screen root never grows with its content. It will explain, from
 the [fling
-ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/fling-as-android-flings.md),
+ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/fling-as-android-flings.md),
 that a game gets one fling on every platform, Android's: the release
 speed from a least-squares fit of the last 100 ms of moves, and
 `OverScroller`'s spline, so a hard flick goes far and stops crisply; and
@@ -296,7 +296,7 @@ default members.
 
 The three layers in which the kits' cost is measured, from the
 [performance
-ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/measure-performance-in-three-layers.md):
+ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/measure-performance-in-three-layers.md):
 counts of per-frame work pinned in the tests (the only layer that can
 fail a check), frame times and memory headless in `benches` (`just
 bench`, `just bench-memory`), and real rendering in a scripted showcase

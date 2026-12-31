@@ -21,7 +21,7 @@ features, plus the kit, pinned to a revision:
 ```toml
 [dependencies]
 bevy = "0.20.1"
-neon_ui = { git = "https://github.com/manuelmauro/ui_kits", rev = "..." }
+neon_ui = { git = "https://github.com/manuelmauro/ui-kits", rev = "..." }
 ```
 
 For pastel, depend on `pastel_ui` instead. Cargo finds either crate by

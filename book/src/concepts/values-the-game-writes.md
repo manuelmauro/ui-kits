@@ -67,7 +67,7 @@ undo a drag's hold on it, or the other way round.
 | `EntityCursor` | `interactive()` widgets, at "not allowed" while they look disabled |
 
 The table follows the
-[used-layer ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/the-kit-owns-the-used-layer.md)'s
+[used-layer ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/the-kit-owns-the-used-layer.md)'s
 inventory. Colours and `Outline` used to be in it, held by a fade and by
 a focus ring. The kit derives them instead (below).
 
@@ -76,7 +76,7 @@ a focus ring. The kit derives them instead (below).
 Holding colours had a cost. Every way Bevy can copy, move or remove an
 entity was a case the record had to handle, and each one needed a fix of
 its own. The decision
-[The kit owns the used layer](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/the-kit-owns-the-used-layer.md)
+[The kit owns the used layer](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/the-kit-owns-the-used-layer.md)
 takes colours and the outline out of the hold model and splits them into
 three layers, named as in CSS:
 
@@ -222,9 +222,9 @@ there is no layer for it to own there.
 - `FadeOut`'s API docs: everything a fade does, until
   [Fades and inert subtrees](../contributing/planned-pages.md#fades-and-inert-subtrees)
   is written.
-- The [drag-areas ADR](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/follow-one-finger-per-drag-area.md):
+- The [drag-areas ADR](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/follow-one-finger-per-drag-area.md):
   which controls a drag area holds off, and when, until
   [Taps, drags and drag areas](../contributing/planned-pages.md#taps-drags-and-drag-areas)
   is written.
 - The full model, with every edge case:
-  [Hold back what others write](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/hold-back-what-others-write.md).
+  [Hold back what others write](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/hold-back-what-others-write.md).
