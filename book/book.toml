@@ -1,5 +1,5 @@
 [book]
-title = "ui_kits"
+title = "ui-kits"
 description = "Mobile-first UI kits for Bevy games, over one headless core"
 authors = ["Manuel Mauro"]
 language = "en"
@@ -10,5 +10,5 @@ src = "src"
 build-dir = "../target/book"
 
 [output.html]
-git-repository-url = "https://github.com/manuelmauro/ui_kits"
-edit-url-template = "https://github.com/manuelmauro/ui_kits/edit/main/book/{path}"
+git-repository-url = "https://github.com/manuelmauro/ui-kits"
+edit-url-template = "https://github.com/manuelmauro/ui-kits/edit/main/book/{path}"

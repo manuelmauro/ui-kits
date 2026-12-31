@@ -99,4 +99,4 @@ frame as you put it on.
 ## Next steps
 
 - The decision behind this, and how it is tested:
-  [Animations ask for the frames they move in](https://github.com/manuelmauro/ui_kits/blob/main/docs/adr/animations-ask-for-their-frames.md).
+  [Animations ask for the frames they move in](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/animations-ask-for-their-frames.md).
