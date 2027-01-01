@@ -10,5 +10,5 @@ src = "src"
 build-dir = "../target/book"
 
 [output.html]
-git-repository-url = "https://github.com/manuelmauro/ui-kits"
-edit-url-template = "https://github.com/manuelmauro/ui-kits/edit/main/book/{path}"
+git-repository-url = "https://github.com/nuts-and-bolts-dev/ui-kits"
+edit-url-template = "https://github.com/nuts-and-bolts-dev/ui-kits/edit/main/book/{path}"
