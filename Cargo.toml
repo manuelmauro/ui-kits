@@ -28,7 +28,7 @@ default-members = ["crates/benches", "crates/headless_ui", "crates/mono_ui", "cr
 version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/manuelmauro/ui-kits"
+repository = "https://github.com/nuts-and-bolts-dev/ui-kits"
 # Not on crates.io yet: games depend on the kits by git revision until
 # their API settles.
 publish = false

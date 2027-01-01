@@ -158,7 +158,7 @@ The two kits behave alike because there is only one implementation of
 the behaviour. A change to the core and to both kits lands in one pull
 request, checked by all of their tests. The decision, and when the core
 might move to a repository of its own, is recorded in
-[Kits share a headless core](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/shared-headless-core.md).
+[Kits share a headless core](https://github.com/nuts-and-bolts-dev/ui-kits/blob/main/docs/adr/shared-headless-core.md).
 
 ## Recap
 

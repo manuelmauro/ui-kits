@@ -19,7 +19,7 @@ differs.
 ## Use
 
 ```toml
-mono_ui = { git = "https://github.com/manuelmauro/ui-kits", rev = "..." }
+mono_ui = { git = "https://github.com/nuts-and-bolts-dev/ui-kits", rev = "..." }
 ```
 
 ```rust,ignore

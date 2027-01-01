@@ -89,7 +89,7 @@ If the order matters to you, state it.
 ## What the kit derives, and where
 
 Following the accepted decision
-[The kit owns the used layer](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/the-kit-owns-the-used-layer.md),
+[The kit owns the used layer](https://github.com/nuts-and-bolts-dev/ui-kits/blob/main/docs/adr/the-kit-owns-the-used-layer.md),
 two phases derive what Bevy draws, rather than holding back your writes:
 
 - `BeforeLayout` lays out each outline the kit owns (its width and
@@ -118,4 +118,4 @@ says what that means for your code.
   your system writes a component the kit writes too.
 - The decision behind the phases, why each one sits where it does, and
   the rules the kits' systems keep in them:
-  [Order the kits' systems by phases](https://github.com/manuelmauro/ui-kits/blob/main/docs/adr/order-the-kits-systems-by-phases.md).
+  [Order the kits' systems by phases](https://github.com/nuts-and-bolts-dev/ui-kits/blob/main/docs/adr/order-the-kits-systems-by-phases.md).

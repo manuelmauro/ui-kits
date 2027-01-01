@@ -25,9 +25,9 @@ Games depend on a kit by git revision; Cargo finds it by name in the
 workspace:
 
 ```toml
-neon_ui = { git = "https://github.com/manuelmauro/ui-kits", rev = "..." }
-pastel_ui = { git = "https://github.com/manuelmauro/ui-kits", rev = "..." }
-mono_ui = { git = "https://github.com/manuelmauro/ui-kits", rev = "..." }
+neon_ui = { git = "https://github.com/nuts-and-bolts-dev/ui-kits", rev = "..." }
+pastel_ui = { git = "https://github.com/nuts-and-bolts-dev/ui-kits", rev = "..." }
+mono_ui = { git = "https://github.com/nuts-and-bolts-dev/ui-kits", rev = "..." }
 ```
 
 `just ci` checks the format, lints the kits, their screens and the
